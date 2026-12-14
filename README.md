@@ -1,0 +1,1 @@
+# How-Much-Does-Fintech-App-Development-Cost-in-the-UAE-A-Guide-for-Founders-and-Product-Teams
